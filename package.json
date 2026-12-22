@@ -1,0 +1,13 @@
+{
+  "name": "cnworkday",
+  "version": "0.1.0",
+  "description": "中国工作日 / 节假日查询命令行：今天上不上班、下个假期是哪天、两段日期之间有几个工作日。零配置。",
+  "keywords": ["workday", "holiday", "china", "chinese", "调休", "节假日", "工作日", "cli", "日历"],
+  "license": "MIT",
+  "bin": { "cnworkday": "./cli.js" },
+  "main": "index.js",
+  "files": ["cli.js", "index.js", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "chinese-days": "^2.0.0" }
+}
